@@ -25,7 +25,7 @@ _Onda triangular osciloscopio real_
 ![](images/Ejecución3Scope.jpg)
 _Onda triangular en interfaz gráfica_
 
-![](images/OndaCuadrada.jpg)
+![](images/OndaCuadradaPrueba.jpg)
 _Onda cuadrada osciloscopio real_
 
 ![](images/Ejecucion2Scope.jpg)
