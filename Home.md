@@ -16,13 +16,13 @@ _Montaje circuito de protección_
 ![](images/OndaSinusoidal.jpg)
 _Onda sinusoidal osciloscopio real_
 
-![](images/EjecuciónScope.jpg)
+![](images/EjecucionScope.jpg)
 _Onda sinusoidal en interfaz gráfica_
 
 ![](images/Ondatriangular.jpg)
 _Onda triangular osciloscopio real_
 
-![](images/Ejecución3Scope.jpg)
+![](images/Ejecucion3Scope.jpg)
 _Onda triangular en interfaz gráfica_
 
 ![](images/OndaCuadradaPrueba.jpg)
