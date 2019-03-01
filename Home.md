@@ -1,6 +1,6 @@
 # Osciloscopio Digital
 
-![](https://github.com/AMCA15/oscilloscope-demoqe128/blob/develop/Project_Images/Digital_Scope.jpg)
+![](images/Digital_Scope.jpg)
 
 ## Introducción al proyecto:
 ## Contenido:

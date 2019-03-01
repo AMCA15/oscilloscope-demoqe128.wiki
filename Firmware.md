@@ -4,12 +4,12 @@
 * [Protocolo de comunicación](#Protocolo-de-comunicación)
 
 ### Adquisición de señales analógicas
-![Configuración Microcontrolador](https://github.com/AMCA15/oscilloscope-demoqe128/blob/develop/Project_Images/micro-normal.png)
+![Configuración Microcontrolador](images/micro-normal.png)
 _Configuración Microcontrolador_
-![Interrupciones Microcontrolador](https://github.com/AMCA15/oscilloscope-demoqe128/blob/develop/Project_Images/micro-interrupt.jpg)
+![Interrupciones Microcontrolador](images/micro-interrupt.jpg)
 _Interrupciones Microcontrolador_
 
 
 ###  Protocolo de comunicación
-![Trama final](https://github.com/AMCA15/oscilloscope-demoqe128/blob/develop/Project_Images/Trama%20final.jpg)
+![Trama final](images/Trama%20final.jpg)
 _Trama para la comunicación_
