@@ -9,3 +9,5 @@
 * [Interfaz Gráfica del osciloscopio digital](https://github.com/AMCA15/oscilloscope-demoqe128/wiki/Interfaz-Gr%C3%A1fica-del-osciloscopio-digital)
 
 ## Ejecución del proyecto:
+
+![](images/Montaje.jpg)
