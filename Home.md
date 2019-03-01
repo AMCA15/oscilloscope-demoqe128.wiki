@@ -28,11 +28,11 @@ _Onda triangular en interfaz gráfica_
 ![](images/OndaCuadrada.jpg)
 _Onda cuadrada osciloscopio real_
 
-![](images/Ejecución2Scope.jpg)
+![](images/Ejecucion2Scope.jpg)
 _Onda triangular en interfaz gráfica_
 
 ![](images/OndaTTLCanalDigital.jpg)
 _Onda TTL osciloscopio real_
 
-![](images/Ejecucion4Digital.jpg)
+![](images/Ejecucion4DigitalScope.jpg)
 _Onda TTL en interfaz gráfica_
