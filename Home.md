@@ -10,7 +10,7 @@
 
 ## Ejecución del proyecto:
 
-![](images/Montaje.jpg)
+![](images/MontajeFinal.jpg)
 _Montaje circuito de protección_
 
 ![](images/OndaSinusoidal.jpg)
