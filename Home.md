@@ -11,3 +11,27 @@
 ## Ejecución del proyecto:
 
 ![](images/Montaje.jpg)
+
+![](images/OndaSinusoidal.jpg)
+**Onda sinusoidal osciloscopio real**
+
+![](images/EjecuciónScope.jpg)
+**Onda sinusoidal en interfaz gráfica**
+
+![](images/Ondatriangular.jpg)
+**Onda triangular osciloscopio real**
+
+![](images/Ejecución3Scope.jpg)
+**Onda triangular en interfaz gráfica**
+
+![](images/OndaCuadrada.jpg)
+**Onda cuadrada osciloscopio real**
+
+![](images/Ejecución2Scope.jpg)
+**Onda triangular en interfaz gráfica**
+
+![](images/OndaTTLCanalDigital.jpg)
+**Onda TTL osciloscopio real**
+
+![](images/Ejecucion4Digital.jpg)
+**Onda TTL en interfaz gráfica**
