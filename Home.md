@@ -11,27 +11,28 @@
 ## Ejecución del proyecto:
 
 ![](images/Montaje.jpg)
+_Montaje circuito de protección_
 
 ![](images/OndaSinusoidal.jpg)
-**Onda sinusoidal osciloscopio real**
+_Onda sinusoidal osciloscopio real_
 
 ![](images/EjecuciónScope.jpg)
-**Onda sinusoidal en interfaz gráfica**
+_Onda sinusoidal en interfaz gráfica_
 
 ![](images/Ondatriangular.jpg)
-**Onda triangular osciloscopio real**
+_Onda triangular osciloscopio real_
 
 ![](images/Ejecución3Scope.jpg)
-**Onda triangular en interfaz gráfica**
+_Onda triangular en interfaz gráfica_
 
 ![](images/OndaCuadrada.jpg)
-**Onda cuadrada osciloscopio real**
+_Onda cuadrada osciloscopio real_
 
 ![](images/Ejecución2Scope.jpg)
-**Onda triangular en interfaz gráfica**
+_Onda triangular en interfaz gráfica_
 
 ![](images/OndaTTLCanalDigital.jpg)
-**Onda TTL osciloscopio real**
+_Onda TTL osciloscopio real_
 
 ![](images/Ejecucion4Digital.jpg)
-**Onda TTL en interfaz gráfica**
+_Onda TTL en interfaz gráfica_
