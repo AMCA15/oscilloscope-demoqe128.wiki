@@ -27,8 +27,24 @@ luego de obtener la data sincronizada se procede a separar esta en cada byte, pa
 
 ### Callbacks
 
+Como mencionamos anteriormente, los callback son funciones que se activan a partir de condicionales que se pueden ejecutar en la interfaz gráfica a medida que sea requerido, los callbacks utilizados en la interfaz gráfica son:
 
+*  readSerial
+*  UIFigureRequest
+*  TimeKnobValueChanged
+*  CH1KnobValueChanged / CH2KnobValueChanged
+*  CH1AnaButtonValueChanged / CH2AnaButtonValueChanged 
+*  CH1DigButtonValueChanged / CH2DigButtonValueChanged
+
+El callback mas importante puede ser el readSerial, el cual se genera el evento cuando el buffer se encuentra lleno, y este se encarga de leer la data del buffer y añadir los puntos a la grafica en la aplicación. 
+
+El callback UIFigureRequest se encarga de detener el tiempo, cerrar el puerto serial y en resumen finalizar el proceso de lectura y graficación, con el fin de que cuando se cierre la aplicación sea todo ejecutado correctamente y en orden para que en la próxima ejecución todas las variables se encuentren ordenadas.
+
+Por último los callbacks relacionados con ValueChanged son aquellos que se encargan de encender y apagar tanto los canales analógicos como los digitales, ademas de realizar las funciones de acomodar la escala tanto para el tiempo como para la amplitud.
 
 ### Ejecución de la GUI
+
+Ejecución simulada para la GUI propuesta.
+
 ![Ejecución](images/ScopeJPG.jpg)
 _Prueba de la Interfaz Gráfica_
