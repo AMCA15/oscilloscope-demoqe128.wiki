@@ -1,5 +1,5 @@
 # Contenido:
-* [Código interfaz gráfica](https://github.com/AMCA15/oscilloscope-demoqe128/blob/develop/Scope.mlapp)
+* [Código interfaz gráfica](https://github.com/AMCA15/oscilloscope-demoqe128/tree/develop/GUI)
 * [Diagrama de flujo interfaz gráfica PC](#Diagrama-de-flujo-interfaz-gráfica-pc)
 * [Decodificación de la trama](#Decodificación-de-la-trama)
 * [Callbacks](#Callbacks)
