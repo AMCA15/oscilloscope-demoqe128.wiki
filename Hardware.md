@@ -8,7 +8,7 @@
 ![Circuito Regulador](images/CircuitoRegulador.jpg)
 _Circuito Regulador_
 
-![Circuito Adquisición Analogico](images/Circuito_Adquisición_Analogico.jpg)
+![Circuito Adquisición Analogico](images/Circuito_Adquisicion_Analogico.jpg)
 _Circuito Adquisición Analógico_
 
 ![Circuito Adquisicion Digital](images/Circuito_Adquisicion_Digital.jpg)
