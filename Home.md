@@ -1,6 +1,6 @@
 # Osciloscopio Digital
 
-![](images/OndaSinusoidal.jpg)
+![](images/Digital_Scope.jpg)
 
 ## Introducción al proyecto:
 El proceso de investigación en el sistema embebido DEMOQE128, está enfocado principalmente a ofrecer un conjunto de conocimientos en cuanto al manejo de la placa de desarrollo, con el fin de poder implementar cualquier tipo de aplicación orientada a resolver un problema específico de ingeniería, y de esta manera contar con un equipo liviano, de menos tamaño, bajo consumo de potencia y una alta velocidad de procesamiento en cuanto a la ejecución de tareas.
